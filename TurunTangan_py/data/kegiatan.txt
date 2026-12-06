@@ -1,0 +1,6 @@
+id,nama,kategori,lokasi,waktu,durasi_jam,keahlian_dibutuhkan,kuota,status
+K001,Cek Kesehatan Gratis Warga,Kesehatan,Puskesmas Kebon Jahe,Sabtu Pagi,4.5,Medis,2,Selesai
+K002,Kelas Literasi Anak Teluk Betung,Literasi,TBM Kampung Merdeka,Sabtu Sore,3.0,Pengajar,2,Dibuka
+K003,Bagi Paket Sembako Warga,Kemanusiaan,Balai Kel. Panjang Selatan,Jumat Pagi,3.0,Logistik,2,Selesai
+K004,Bersih Pantai Sukaraja,Lingkungan Pesisir,Pantai Sukaraja,Minggu Pagi,3.0,Kebersihan,2,Dibuka
+K005,Dokumentasi Desa Bulok Kalianda,Pemberdayaan,Desa Bulok Kalianda,Minggu Sore,3.0,Dokumentasi,1,Dibuka

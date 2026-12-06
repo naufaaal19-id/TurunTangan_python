@@ -1,0 +1,12 @@
+username,password,role,id_relawan
+pengelola,admin123,pengelola,
+dimas,relawan123,relawan,R001
+siti,relawan123,relawan,R002
+budi,relawan123,relawan,R003
+maya,relawan123,relawan,R004
+fajar,relawan123,relawan,R005
+putri,relawan123,relawan,R006
+rina,relawan123,relawan,R007
+hendra,relawan123,relawan,R008
+bagas,relawan123,relawan,R009
+naufal12,123456,relawan,R010

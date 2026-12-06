@@ -1,15 +1,14 @@
-"""Titik masuk aplikasi TurunTangan. Jalankan dengan: python main.py"""
-import tkinter as tk
+"""Titik masuk aplikasi TurunTangan. Jalankan: python main.py"""
 
-from turuntangan.ui import AplikasiTurunTangan
+import os  # os.path: menentukan lokasi folder data di samping main.py
+
+from turuntangan.ui import AplikasiTurunTangan  # jendela utama aplikasi
 
 
 def main():
-    """Buat jendela utama lalu jalankan event loop Tkinter."""
-    root = tk.Tk()
-    root.geometry("620x440")
-    AplikasiTurunTangan(root)
-    root.mainloop()
+    """Membuat jendela utama dan menjalankannya sampai ditutup."""
+    folder_data = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
+    AplikasiTurunTangan(folder_data).mainloop()
 
 
 if __name__ == "__main__":

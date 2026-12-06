@@ -1,0 +1,7 @@
+id_kegiatan,id_relawan,status,peran,hadir
+K003,R003,Disetujui,Ketua Logistik,Ya
+K002,R002,Disetujui,Pengajar,
+K002,R007,Disetujui,Pengajar,
+K001,R001,Disetujui,Medis,
+K001,R006,Disetujui,Medis,
+K003,R008,Ditolak,,

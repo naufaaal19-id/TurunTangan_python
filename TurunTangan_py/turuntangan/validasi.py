@@ -1,27 +1,40 @@
-"""Validasi input form. Semua fungsi memakai raise ValueError jika input salah."""
+"""Pengecekan isian pengguna. Isian yang salah menghasilkan ValueError (raise)."""
 
 
-def validasi_relawan(nama, email, keahlian):
-    """Periksa input relawan; kembalikan (nama, email, keahlian) yang sudah dirapikan."""
-    nama, email, keahlian = nama.strip(), email.strip(), keahlian.strip()
-    if not nama or not email or not keahlian:
-        raise ValueError("Semua kolom wajib diisi!")
-    # Aturan sama dengan Java: berakhiran @gmail.com dan ada nama di depannya
-    if not email.endswith("@gmail.com") or len(email) <= 10:
-        raise ValueError("Email harus berakhiran @gmail.com!")
-    return nama, email, keahlian
+def cek_wajib(**isian):
+    """Memastikan semua isian terisi. **isian: pasangan nama=nilai (jumlahnya bebas)."""
+    for nama, nilai in isian.items():
+        if str(nilai).strip() == "":
+            raise ValueError(f"Isian '{nama}' wajib diisi")
 
 
-def validasi_kegiatan(nama, lokasi, kuota_teks, durasi_teks):
-    """Periksa input kegiatan; kembalikan (nama, lokasi, kuota, durasi) dengan angka int."""
-    nama, lokasi = nama.strip(), lokasi.strip()
-    kuota_teks, durasi_teks = kuota_teks.strip(), durasi_teks.strip()
-    if not nama or not lokasi or not kuota_teks or not durasi_teks:
-        raise ValueError("Semua kolom wajib diisi!")
+def cek_tanpa_koma(*teks):
+    """Memastikan tidak ada koma di isian, karena koma memisahkan kolom di file CSV.
+
+    *teks: sejumlah teks yang dicek sekaligus.
+    """
+    for t in teks:
+        if "," in str(t):
+            raise ValueError("Isian tidak boleh mengandung tanda koma (,)")
+
+
+def cek_angka_positif(nilai, nama, bulat=False):
+    """Mengubah isian menjadi angka dan memastikan lebih dari 0. Mengembalikan angka."""
     try:
-        kuota, durasi = int(kuota_teks), int(durasi_teks)
+        angka = float(nilai)
     except ValueError:
-        raise ValueError("Kuota dan durasi harus berupa angka (contoh: 300)!")
-    if kuota <= 0 or durasi <= 0:
-        raise ValueError("Kuota dan durasi harus lebih dari 0!")
-    return nama, lokasi, kuota, durasi
+        raise ValueError(f"{nama} harus berupa angka")
+    if angka <= 0:
+        raise ValueError(f"{nama} harus lebih dari 0")
+    if bulat and not angka.is_integer():
+        raise ValueError(f"{nama} harus bilangan bulat")
+    return int(angka) if bulat else angka
+
+
+def cek_akun(username, password):
+    """Username minimal 3 karakter tanpa spasi; password minimal 6 karakter."""
+    if len(username.strip()) < 3 or " " in username.strip():
+        raise ValueError("Username minimal 3 karakter dan tanpa spasi")
+    if len(password) < 6:
+        raise ValueError("Password minimal 6 karakter")
+    cek_tanpa_koma(username, password)

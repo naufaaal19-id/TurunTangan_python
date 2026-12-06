@@ -1,0 +1,11 @@
+id,nama,keahlian,waktu_tersedia,jam_kontribusi,jumlah_kegiatan
+R001,Dimas Aditya,Medis,Sabtu Pagi;Sabtu Sore,10.0,2
+R002,Siti Rahmawati,Pengajar,Sabtu Pagi;Sabtu Sore,40.0,10
+R003,Budi Santoso,Logistik,Jumat Pagi;Minggu Sore,15.0,4
+R004,Maya Sari,Dokumentasi,Sabtu Pagi;Minggu Sore,27.0,8
+R005,Fajar Nugroho,Kebersihan,Sabtu Sore;Minggu Pagi,15.5,4
+R006,Putri Anggraini,Medis,Sabtu Pagi,30.0,7
+R007,Rina Kartika,Pengajar,Sabtu Sore;Minggu Pagi,16.0,4
+R008,Hendra Wijaya,Logistik,Jumat Pagi;Sabtu Pagi,5.0,1
+R009,Bagas Firmansyah,Kebersihan,Minggu Pagi,21.0,6
+R010,naufal,Dokumentasi,Sabtu Pagi;Minggu Pagi,0.0,0
