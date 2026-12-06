@@ -1,4 +1,4 @@
-# TurunTangan (versi sederhana)
+# TurunTangan
 
 Aplikasi desktop Python (tkinter) untuk mengelola relawan dan kegiatan sosial.
 Dua jenis pengguna: **relawan** dan **pengelola** (gabungan koordinator + admin).
@@ -7,7 +7,7 @@ Dua jenis pengguna: **relawan** dan **pengelola** (gabungan koordinator + admin)
     python main.py                            # aplikasi
     python -m unittest discover -s tests -v   # unit test (25 tes)
 
-Tidak ada library tambahan. tkinter bawaan Python (Linux: `sudo apt install python3-tk`).
+Tidak ada library tambahan. tkinter bawaan Python 
 
 ## Akun contoh
 | Jenis | Username | Password |
